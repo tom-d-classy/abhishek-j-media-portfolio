@@ -10,7 +10,7 @@
 <script defer src="gallery.js"></script>
 </head>
 <body>
-<header><a href="./" aria-label="Abhishek J Media Portfolio home">AJ<span>.</span></a><a href="#work">Work <span aria-hidden="true">↘</span></a></header>
+<header><a href="./" aria-label="Abhishek J Media Portfolio home">AJ<span>.</span></a><nav aria-label="Portfolio"><a href="#work">Work</a> <a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero" aria-labelledby="title">
 <div class="art" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -23,7 +23,11 @@
 <div id="projects"></div>
 </section>
 </main>
-<footer>Abhishek J</footer>
+<footer id="contact">
+<h2>Contact</h2>
+<div><strong>Professional</strong><a href="mailto:joeljabhishek@gmail.com">joeljabhishek@gmail.com</a></div>
+<div><strong>College</strong><a href="mailto:abhishek.j@bscpmh.christuniversity.in">abhishek.j@bscpmh.christuniversity.in</a></div>
+</footer>
 <dialog aria-labelledby="viewer-title"><div class="toolbar"><span id="viewer-title"></span><button type="button" id="close" aria-label="Close preview">×</button></div><img id="preview" alt=""><div class="toolbar"><button type="button" id="previous">Previous</button><span id="position" aria-live="polite"></span><button type="button" id="next">Next</button></div></dialog>
 </body>
 </html>

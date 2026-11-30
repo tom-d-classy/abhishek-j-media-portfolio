@@ -13,7 +13,8 @@ function showPage(index) {
   activePage = index;
   const count = activeProject.images.length;
   preview.src = activeProject.images[index];
-  preview.alt = count > 1 ? `${activeProject.title}, page ${index + 1}` : activeProject.title;
+  const label = activeProject.type === 'pdf' ? 'page' : 'design';
+  preview.alt = count > 1 ? `${activeProject.title}, ${label} ${index + 1}` : activeProject.title;
   viewerTitle.textContent = activeProject.title;
   position.textContent = count > 1 ? `${index + 1} / ${count}` : '';
   previous.disabled = index === 0;
@@ -44,7 +45,7 @@ for (const project of projects) {
     image.src = source;
     image.loading = 'lazy';
     image.alt = project.title;
-    caption.textContent = project.type === 'pdf' ? `Page ${index + 1}` : 'View image';
+    caption.textContent = project.type === 'pdf' ? `Page ${index + 1}` : project.images.length > 1 ? `Design ${index + 1}` : 'View image';
     link.append(image, caption);
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
